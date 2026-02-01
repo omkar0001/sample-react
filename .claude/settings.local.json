@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./gradlew app:installDebug:*)",
+      "Bash(curl:*)",
+      "Bash(keytool:*)",
+      "Bash(openssl sha1:*)",
+      "Bash(openssl base64:*)",
+      "Bash(npx react-native run-android)"
+    ]
+  }
+}

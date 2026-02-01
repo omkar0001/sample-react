@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">SampleReactNativeApp</string>
+    <string name="facebook_app_id">416591084114966</string>
+    <string name="facebook_client_token">9ce77561c2a060706375679494ba2dc8</string>
+</resources>
